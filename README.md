@@ -1,5 +1,4 @@
 - 👋 Hi, I’m Łukasz
-- 👀 I’m passionate about skiing
 - 🌱 I’m currently a student at Politechnika Białostocka, studying programming
 - 💞 I’m looking to collaborate on exciting projects!
 - 📫 You can reach me at: lkucikowicz@gmail.com
